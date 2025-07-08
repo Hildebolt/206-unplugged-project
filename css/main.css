@@ -106,7 +106,9 @@ html {
 body {
   font-size: 1em;
   font-family: 'Open Sans', sans-serif;
-  color: #e2e3ed;
+  /* color: #e2e3ed; */
+  /* *** Use a lighter color for text for better color contrast */
+  color: #E9EAF1;
   text-align: left;
 }
 
@@ -118,10 +120,12 @@ ol {
 }
 
 a {
-  color: #e2e3ed;
+  color: 6868A1;
   text-decoration: none;
 }
 
+/* *** Added the h1 for the mission page */
+.mission h1,
 h2 {
   font-family: 'Poppins', sans-serif;
   font-weight: 500;
@@ -129,6 +133,9 @@ h2 {
   margin: 0;
 }
 
+/* *** Added h2 for homepage form and faq page */
+.form-description h2,
+.faq h2,
 h3,
 h4 {
   font-family: 'Poppins', sans-serif;
@@ -286,6 +293,8 @@ input[type=text] {
   color: #2a423a;
   font-style: italic;
   padding: 1em;
+  /* *** Create space between label and input */
+  margin-top: 10px;
 }
 
 input[type=button] {
@@ -324,6 +333,7 @@ input[type=button] {
 .features .features-items {
   display: flex;
   justify-content: center;
+  align-items: flex-start;
   flex-flow: row wrap;
 }
 
@@ -409,7 +419,9 @@ input[type=button] {
   margin: 50px 0 0 0;
 }
 
-.faq h2 {
+/* *** Added h1 for the faq page */
+/* *** Remove .faq h2 since these styles do not apply to the current h2 in the faq page */
+.faq h1 {
   margin-bottom: 40px;
   line-height: 1;
 }
@@ -418,6 +430,8 @@ input[type=button] {
   margin-bottom: 50px;
 }
 
+/* *** Added h2 for the faq page */
+.faq-content h2,
 .faq-content h4 {
   line-height: 1.333;
 }
@@ -520,11 +534,16 @@ input[type=button] {
     margin: 100px 0;
   }
 
+  /* *** Added the h1 for the mission and faq pages */
+  .mission h1,
+  .faq h1,
   h2 {
     font-size: 2.25em;
     line-height: 1.333;
   }
 
+  /* *** Added h2 for homepage form */
+  .form-description h2,
   h3 {
     font-size: 1.5em;
     line-height: 1.25;
@@ -574,6 +593,8 @@ input[type=button] {
     display: flex;
     justify-content: space-between;
     align-content: flex-start;
+    /* *** align the form and form description at their centers */
+    align-items: center;
   }
 
   aside .content-wrapper .form-description,
@@ -588,10 +609,6 @@ input[type=button] {
     margin-bottom: 20px;
   }
 
-  .features .features-items {
-    align-items: flex-start;
-  }
-  
   .features article {
     display: flex;
     align-items: center;
@@ -636,12 +653,15 @@ input[type=button] {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-direction: row;
   }
 
   footer .contact {
     margin-bottom: 0;
   }
 
+  /* *** Added h3 for the footer */
+  footer h3,
   footer h4 {
     font-size: 1.5em;
     margin-bottom: 40px;
@@ -655,7 +675,7 @@ input[type=button] {
     width: 12.5em;
     justify-content: space-between;
   }
-  
+
   footer .copyright {
     width: 100%;
   }
@@ -678,7 +698,7 @@ input[type=button] {
   .map figure {
     padding-bottom: 45.5%;
   }
-  
+
   .contact-section .content-wrapper h2 {
     width: 80%;
   }
@@ -689,6 +709,8 @@ input[type=button] {
     align-items: flex-start;
   }
 
+  /* *** Added h3 for the about page */
+  .contact-content h3,
   .contact-content h4 {
     font-size: 1.5em;
   }
@@ -696,8 +718,7 @@ input[type=button] {
   /* ==========================================================================
    FAQ Page
    ========================================================================== */
-  
-   .faq .content-wrapper {
+  .faq .content-wrapper {
     justify-content: space-between;
   }
 
@@ -705,10 +726,14 @@ input[type=button] {
     flex-basis: 45%;
   }
 
+  /* *** Added h1 for the faq page */
+  .faq h1,
   .faq h2 {
     width: 100%;
   }
 
+  /* *** Added h2 for the faq page */
+  .faq h2,
   .faq h4,
   .faq p {
     font-size: .875em;
@@ -733,6 +758,8 @@ input[type=button] {
     font-size: 2.25em;
   }
 
+  /* *** Added h2 for homepage form */
+  .form-description h2,
   h3,
   h4 {
     font-size: 1.875em;
@@ -765,6 +792,7 @@ input[type=button] {
 
   /* Features */
 
+
   .features h2 {
     width: 90%;
   }
@@ -783,6 +811,8 @@ input[type=button] {
     width: 42%;
   }
 
+  /* *** Added h3 for the footer */
+  footer h3,
   footer h4 {
     font-size: 1.875em;
   }
@@ -794,12 +824,16 @@ input[type=button] {
     padding-bottom: 37.5%;
   }
 
+  /* *** Added h1 for the about page */
+  .mission h1,
   .mission h2,
   .contact-section .content-wrapper h2 {
     width: 95%;
     font-size: 3em;
   }
 
+  /* *** Added h3 for the about page */
+  .contact-content h3,
   .contact-content h4 {
     font-size: 1.875em;
   }
@@ -807,11 +841,14 @@ input[type=button] {
   /* ==========================================================================
   FAQ Page
   ========================================================================== */
-  .faq h2 {
+  /* *** No longer needed since updating header hierarchy */
+  /* .faq h2 {
     width: 100%;
     font-size: 3em;
-  }
+  } */
 
+  /* *** Added h2 for the faq page */
+  .faq h2,
   .faq h4,
   .faq p {
     font-size: 1.125em;
@@ -844,11 +881,11 @@ input[type=button] {
   }
 
   a[href]:after {
-    content: " ("attr(href) ")";
+    content: " (" attr(href) ")";
   }
 
   abbr[title]:after {
-    content: " ("attr(title) ")";
+    content: " (" attr(title) ")";
   }
 
   /*
